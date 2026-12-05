@@ -8,7 +8,7 @@ Under **zSofisticated** I build and share open AI tools for go-to-market teams: 
 
 ---
 
-## One system, nine tools
+## One system, eight tools
 
 Each repo solves one step. Used together, they take a small or medium-sized B2B team from *"who are we, and who should we talk to?"* to *"what did we learn from the call?"*
 
@@ -19,15 +19,14 @@ flowchart TD
     V --> C["Budget allocator<br/>Spend split by channel"]
     V --> D["Outreach personalizer<br/>First lines for GO leads"]
     C --> E["Content engine<br/>Scored posts, branded reels"]
-    D --> F["AI slop detector<br/>Checks copy before it ships"]
-    E --> F
-    F --> G["Meeting intelligence<br/>Follow-up, actions, coaching"]
+    D --> G["Meeting intelligence<br/>Follow-up, actions, coaching"]
+    E --> G
     G -. learnings feed back .-> B
 
     classDef plan fill:#C8A96E,stroke:#8B6B3A,color:#0D0D0D
     classDef do fill:#0D0D0D,stroke:#C8A96E,color:#C8A96E
     class A,B,V,C plan
-    class D,E,F,G do
+    class D,E,G do
 ```
 
 <sub>Gold = plan (strategy) · Black = do (execution)</sub>
@@ -41,8 +40,7 @@ flowchart TD
 | 5. Open the conversation | [cold-outreach-personalizer](https://github.com/zSofisticated/cold-outreach-personalizer) | Writes personalised first lines — only for leads that passed the ICP check | Prompt + Python |
 | 6. Score your posts | [linkedin-content-scorer](https://github.com/zSofisticated/linkedin-content-scorer) | Scores a LinkedIn draft out of 60 before you publish, then rewrites the weak parts | [Live demo](https://zsofisticated.github.io/linkedin-content-scorer/web/) |
 | 7. Make video at scale | [remotion-video-editor-automation-generator](https://github.com/zSofisticated/remotion-video-editor-automation-generator) | Turns a spreadsheet of quotes into branded vertical videos | Code |
-| 8. Final quality check | [ai-slop-detector-gem](https://github.com/zSofisticated/ai-slop-detector-gem) | Flags writing that sounds like AI filler and rewrites it in plain language | Prompt + Claude Skill |
-| 9. Learn from every call | [meeting-intelligence-gem](https://github.com/zSofisticated/meeting-intelligence-gem) | Turns a meeting transcript into a summary, follow-up email, next steps and coaching | Prompt |
+| 8. Learn from every call | [meeting-intelligence-gem](https://github.com/zSofisticated/meeting-intelligence-gem) | Turns a meeting transcript into a summary, follow-up email, next steps and coaching | Prompt |
 
 Most tools are prompts you paste into Claude, ChatGPT or Gemini — no developers needed to get started.
 
