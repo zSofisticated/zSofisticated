@@ -1,6 +1,6 @@
 # Hi, I'm Zsofia Raffa
 
-**GTM & AI growth expert** — I work in partner marketing with system integrators and OEMs across EMEA.
+**EMEA Partner Marketing at AVEVA** — I work with system integrators and OEMs across EMEA, a partner network of around 2,000 AVEVA-certified system integrators.
 
 15+ years of B2B marketing across EMEA and 20+ markets — demand generation, partner marketing and go-to-market strategy at **Tesla Energy, Kodak Alaris, ADLINK Technology** (NVIDIA partner ecosystem), **Mindshare/WPP** (Lufthansa) and **IBM**. LinkedIn Featured Creator, published in LinkedIn News.
 
